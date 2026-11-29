@@ -574,6 +574,7 @@ return {
   ["BGMICEOO-ZDBR-NW3K-GFLW"] = { valid = true, expire = "2026-11-17 17:15:01" },
   ["BGMICEOO-ZEMX-7FJF-A42C"] = { valid = true, expire = "2026-11-17 19:10:47" },
   ["BGMICEOO-ZMXB-Z3MY-W5QE"] = { valid = true, expire = "2026-11-17 08:21:20" },
+  ["DEVL-BDNN-9SY3-Z4UH"] = { valid = true, expire = "2026-11-29 14:38:19", created = "2026-11-29 12:38:19", creator = "618380424" },
   ["DEVL-JHAZ-3FF5-3UVN"] = { valid = true, expire = "2026-11-26 19:52:03" },
   ["DEVL-Q795-8UHM-2CGD"] = { valid = true, expire = "2026-12-01 19:04:27" },
   ["DEVL-SMVC-Z4YZ-VZYT"] = { valid = true, expire = "2026-11-27 22:29:45" },
