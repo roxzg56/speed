@@ -975,6 +975,7 @@ return {
   ["RX2-ZJF2-69LE-2YZH"] = { valid = true, expire = "2026-11-23 17:51:19" },
   ["RX2-ZQAZ-VPB4-LKA5"] = { valid = true, expire = "2026-11-24 18:06:14" },
   ["VILLN-22TF-JMKZ-2Q3N"] = { valid = true, expire = "2026-11-24 18:59:06" },
+  ["VILLN-236P-JUHF-T4VR"] = { valid = true, expire = "2026-11-29 21:14:02", created = "2026-11-29 20:14:02", creator = "1069319252" },
   ["VILLN-262Y-M5RW-B4NH"] = { valid = true, expire = "2026-11-27 23:36:04" },
   ["VILLN-29BD-76PT-QUUH"] = { valid = true, max_devices = 2, expire = "2026-11-20 23:53:56" },
   ["VILLN-2AP4-M2FZ-FCLP"] = { valid = true, expire = "2026-11-16 21:17:24" },
