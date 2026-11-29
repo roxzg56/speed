@@ -663,6 +663,7 @@ return {
   ["ROXKY-435S-WRKT-2GX7"] = { valid = true, expire = "2026-11-29 17:07:49" },
   ["ROXKY-9FQA-379V-XDTL"] = { valid = true, expire = "2026-12-02 16:01:49" },
   ["ROXKY-ADK9-U48B-JT3S"] = { valid = true, expire = "2026-12-02 20:58:04" },
+  ["ROXKY-ANZC-TQ9N-JKY7"] = { valid = true, expire = "2026-12-03 18:25:50", created = "2026-11-29 18:25:50", creator = "8922861745" },
   ["ROXKY-F7XL-5PMR-HE97"] = { valid = true, expire = "2026-12-03 22:12:46" },
   ["ROXKY-HFSQ-K46M-6AYK"] = { valid = true, expire = "2026-12-02 21:02:18" },
   ["ROXKY-JXCP-DFHU-JDVL"] = { valid = true, expire = "2026-12-04 21:37:36" },
