@@ -1105,6 +1105,7 @@ return {
   ["VILLN-8ZT6-U29K-BLW7"] = { valid = true, expire = "2026-11-28 14:09:41" },
   ["VILLN-93KH-9AND-8UYF"] = { valid = true, expire = "2026-11-19 12:37:11" },
   ["VILLN-98AN-KVFQ-VL65"] = { valid = true, expire = "2026-11-20 14:42:24" },
+  ["VILLN-9AEQ-CLCF-DRLU"] = { valid = true, expire = "2026-11-30 15:33:20", created = "2026-11-30 14:33:20", creator = "1069319252" },
   ["VILLN-9F3F-69N6-8ZJA"] = { valid = true, expire = "2026-11-22 03:02:57" },
   ["VILLN-9FGE-3CLN-B5KU"] = { valid = true, expire = "2026-11-21 08:37:02" },
   ["VILLN-9KA2-H5YT-HWM6"] = { valid = true, expire = "2026-11-25 10:30:43" },
