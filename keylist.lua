@@ -578,6 +578,7 @@ return {
   ["DEVL-4JCZ-H96Q-647V"] = { valid = true, expire = "2026-12-08 09:01:45" },
   ["DEVL-ADDK-B648-2655"] = { valid = true, expire = "2026-12-08 09:01:55" },
   ["DEVL-AE6B-TTJK-HHEH"] = { valid = true, expire = "2026-12-08 09:02:09" },
+  ["DEVL-AKTZ-R4YF-Y6QU"] = { valid = true, expire = "2026-12-08 17:29:15", created = "2026-12-01 17:29:15", creator = "618380424" },
   ["DEVL-AP53-7MPW-WPCJ"] = { valid = true, expire = "2026-12-08 09:01:51" },
   ["DEVL-BDNN-9SY3-Z4UH"] = { valid = true, expire = "2026-11-29 14:38:19" },
   ["DEVL-DA9Y-FEEF-ADAT"] = { valid = true, expire = "2026-12-08 09:02:05" },
