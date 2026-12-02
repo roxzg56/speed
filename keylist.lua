@@ -164,6 +164,7 @@ return {
   ["BGMI-CAQX-AP64-3V2T"] = { valid = true, expire = "2026-11-24 16:32:09" },
   ["BGMI-CD49-KW9V-UWUV"] = { valid = true, expire = "2026-11-22 09:42:42" },
   ["BGMI-CDX4-N82X-98GK"] = { valid = true, expire = "2026-11-22 12:50:31" },
+  ["BGMI-CHRX-28EH-MA59"] = { valid = true, expire = "2027-01-01 14:22:46", created = "2026-12-02 14:22:46", creator = "2126486054" },
   ["BGMI-CKSB-YBL5-HMP2"] = { valid = true, expire = "2026-11-22 00:28:36" },
   ["BGMI-CP5J-55U8-RV2E"] = { valid = true, expire = "2026-11-26 03:21:27" },
   ["BGMI-CPWU-KR57-H2AK"] = { valid = true, expire = "2026-11-20 10:14:01" },
