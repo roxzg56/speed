@@ -736,6 +736,7 @@ return {
   ["ROXKY-4G6R-NA4L-JZ6K"] = { valid = true, expire = "2026-12-08 21:19:22" },
   ["ROXKY-5NG5-4PMC-W6CF"] = { valid = true, max_devices = 2, expire = "2026-12-08 23:01:23" },
   ["ROXKY-8LRM-5BDS-7R5A"] = { valid = true, max_devices = 10, expire = "2026-12-02 09:03:36" },
+  ["ROXKY-8Z84-KSYL-82GE"] = { valid = true, max_devices = 10, expire = "2026-12-09 14:13:29", created = "2026-12-02 14:13:29", creator = "8922861745" },
   ["ROXKY-9FQA-379V-XDTL"] = { valid = true, expire = "2026-12-02 16:01:49" },
   ["ROXKY-ADK9-U48B-JT3S"] = { valid = true, expire = "2026-12-02 20:58:04" },
   ["ROXKY-ANZC-TQ9N-JKY7"] = { valid = true, expire = "2026-12-03 18:25:50" },
