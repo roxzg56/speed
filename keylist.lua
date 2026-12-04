@@ -384,6 +384,7 @@ return {
   ["BGMI-N6Q9-EC4D-U7VK"] = { valid = true, expire = "2026-11-24 20:50:10" },
   ["BGMI-NAXE-XPLC-VV3Q"] = { valid = true, expire = "2026-11-22 23:02:57" },
   ["BGMI-NCY7-7KBS-E6CR"] = { valid = true, expire = "2026-11-23 15:42:40" },
+  ["BGMI-ND63-X5LS-5YJ3"] = { valid = true, expire = "2026-12-04 07:32:38", created = "2026-12-04 06:32:38", creator = "2126486054" },
   ["BGMI-NEP8-RKWR-BSXQ"] = { valid = true, expire = "2026-12-02 19:27:25" },
   ["BGMI-NF58-W459-BUGE"] = { valid = true, expire = "2026-11-24 17:22:52" },
   ["BGMI-NGFP-KM4V-EU4C"] = { valid = true, expire = "2026-11-21 01:29:35" },
