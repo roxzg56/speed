@@ -580,6 +580,7 @@ return {
   ["BGMI-WEEP-4DY2-EXE3"] = { valid = false, reason = "Banned by admin", expire = "2026-11-22 10:24:10" },
   ["BGMI-WEW6-75L6-C4SJ"] = { valid = true, expire = "2026-11-25 17:47:27" },
   ["BGMI-WFNA-2UHP-UFZ6"] = { valid = true, expire = "2026-12-03 09:01:12" },
+  ["BGMI-WKR3-B4YE-5CYP"] = { valid = true, expire = "2026-12-04 15:01:15", created = "2026-12-04 14:01:15", creator = "2126486054" },
   ["BGMI-WKU9-QM9L-J6B2"] = { valid = true, expire = "2026-12-02 23:32:11" },
   ["BGMI-WL7N-6T9J-CJ5P"] = { valid = true, expire = "2026-11-23 11:29:40" },
   ["BGMI-WMNB-C9NV-FG87"] = { valid = true, expire = "2026-11-21 12:04:50" },
