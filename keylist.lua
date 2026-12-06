@@ -105,6 +105,7 @@ return {
   ["BGMI-5KR2-8HFS-5H98"] = { valid = true, expire = "2026-12-06 14:23:57" },
   ["BGMI-5LW6-896M-2R5Q"] = { valid = true, expire = "2026-12-04 11:23:20" },
   ["BGMI-5MR4-J9EQ-BEST"] = { valid = true, expire = "2026-12-06 13:30:55", created = "2026-12-06 12:30:55", creator = "2126486054" },
+  ["BGMI-5PH9-FG7C-RQVS"] = { valid = true, expire = "2026-12-06 13:31:21", created = "2026-12-06 12:31:21", creator = "2126486054" },
   ["BGMI-5PHL-2GP4-2TZ2"] = { valid = true, max_devices = 3, expire = "2026-11-23 12:59:18" },
   ["BGMI-5QQW-H5KA-WN8X"] = { valid = true, expire = "2026-11-24 10:44:07" },
   ["BGMI-5S9J-G2J8-ALPW"] = { valid = true, expire = "2026-12-03 13:43:42" },
