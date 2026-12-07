@@ -1033,6 +1033,7 @@ return {
   ["BGMICEOO-ZDBR-NW3K-GFLW"] = { valid = true, expire = "2026-11-17 17:15:01" },
   ["BGMICEOO-ZEMX-7FJF-A42C"] = { valid = true, expire = "2026-11-17 19:10:47" },
   ["BGMICEOO-ZMXB-Z3MY-W5QE"] = { valid = true, expire = "2026-11-17 08:21:20" },
+  ["DEVIL-TCVU-VESS-S8UA"] = { valid = true, expire = "2026-12-14 14:36:14", created = "2026-12-07 14:36:14", creator = "618380424" },
   ["DEVL-2SG3-MNVN-NNLX"] = { valid = true, expire = "2026-12-08 17:29:26" },
   ["DEVL-3RZD-3RH7-YWX6"] = { valid = true, expire = "2026-12-08 17:29:34" },
   ["DEVL-4JCZ-H96Q-647V"] = { valid = true, expire = "2026-12-08 09:01:45" },
