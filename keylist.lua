@@ -453,6 +453,7 @@ return {
   ["BGMI-JYMP-ESAE-JY9D"] = { valid = true, max_devices = 10, expire = "2026-11-24 02:47:39" },
   ["BGMI-JZ9R-MQ9V-VNYP"] = { valid = true, expire = "2026-11-21 13:54:36" },
   ["BGMI-K3J7-ZNBN-QU4P"] = { valid = true, expire = "2026-11-20 11:00:19" },
+  ["BGMI-K6XJ-CAME-ZBUY"] = { valid = true, expire = "2026-12-07 11:57:53", created = "2026-12-07 10:57:53", creator = "2126486054" },
   ["BGMI-K939-C63K-D8X4"] = { valid = true, expire = "2026-11-19 20:49:02" },
   ["BGMI-KAFX-KQJ7-8KXY"] = { valid = true, expire = "2026-11-20 13:34:02" },
   ["BGMI-KC8U-WAA8-NC7Y"] = { valid = true, expire = "2026-12-04 00:13:14" },
