@@ -1301,6 +1301,7 @@ return {
   ["ROXZ-EKLU-W72E-ADSL"] = { valid = true, expire = "2026-11-19 15:27:30" },
   ["ROXZ-ERVT-TRGJ-BYN7"] = { valid = true, expire = "2026-11-25 09:57:47" },
   ["ROXZ-EUYH-LBJC-QVYK"] = { valid = true, expire = "2026-12-11 14:55:19" },
+  ["ROXZ-EWE9-RFLX-NG94"] = { valid = true, expire = "2026-12-14 15:50:02", created = "2026-12-07 15:50:02" },
   ["ROXZ-EWTQ-8U77-M4DC"] = { valid = true, expire = "2026-12-27 11:10:32" },
   ["ROXZ-EXZM-BAXR-ZNLG"] = { valid = true, expire = "2026-12-13 18:49:24" },
   ["ROXZ-F3M4-UJL7-9TNX"] = { valid = true, expire = "2026-12-09 03:17:03" },
