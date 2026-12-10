@@ -1708,6 +1708,7 @@ return {
   ["ROXZ-UMMJ-KHXW-CEQL"] = { valid = true, expire = "2026-11-20 18:55:40" },
   ["ROXZ-UW7E-V7JJ-S9CK"] = { valid = false, reason = "Banned by admin", expire = "2026-12-11 05:29:15" },
   ["ROXZ-V2A6-VAV5-UK6F"] = { valid = true, expire = "2026-11-22 16:48:58" },
+  ["ROXZ-V8ZF-8YSN-NGDX"] = { valid = true, expire = "2026-12-10 18:06:08", created = "2026-12-10 17:06:08" },
   ["ROXZ-VEVW-TDWJ-WLBG"] = { valid = true, expire = "2026-12-10 12:12:21" },
   ["ROXZ-VGJ6-9G9Y-5XGH"] = { valid = true, expire = "2026-11-20 05:24:33" },
   ["ROXZ-VHV9-V8WY-ZVVP"] = { valid = true, expire = "2026-11-28 08:13:30" },
