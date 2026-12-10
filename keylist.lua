@@ -1412,6 +1412,7 @@ return {
   ["R2X-JUJB-U6NE-GB6K"] = { valid = true, expire = "2026-11-26 00:19:06" },
   ["R2X-K29S-HRNZ-C88N"] = { valid = true, max_devices = 2, expire = "2026-12-08 17:54:31" },
   ["R2X-LDAX-735Y-A6ES"] = { valid = true, max_devices = 2, expire = "2026-12-22 18:30:21" },
+  ["R2X-LGW3-H7X6-A86W"] = { valid = true, max_devices = 2, expire = "2027-01-09 23:46:09", created = "2026-12-10 23:46:09", creator = "1050936826" },
   ["R2X-LUPM-26H5-9B63"] = { valid = true, expire = "2027-01-04 19:30:18" },
   ["R2X-NBNE-NCZV-EZVH"] = { valid = true, max_devices = 2, expire = "2026-12-20 14:27:02" },
   ["R2X-NZYD-K9M7-AWGK"] = { valid = true, expire = "2026-12-02 20:11:50" },
