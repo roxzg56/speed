@@ -1337,6 +1337,7 @@ return {
   ["MYNK-P9EC-7L52-4JRU"] = { valid = true, expire = "2026-11-14 15:47:55" },
   ["MYNK-PPEM-GCBU-XUGQ"] = { valid = true, expire = "2026-11-23 17:25:07" },
   ["MYNK-Q8FW-5NRX-UCSZ"] = { valid = true, expire = "2026-11-16 03:33:23" },
+  ["MYNK-QV68-CUXZ-9USY"] = { valid = true, expire = "2026-12-17 19:36:41", created = "2026-12-10 19:36:41", creator = "8537504700" },
   ["MYNK-R4RV-8WQQ-WRM3"] = { valid = true, expire = "2026-11-22 05:36:03" },
   ["MYNK-RV8W-WNMQ-MLFM"] = { valid = true, expire = "2026-11-20 06:49:41" },
   ["MYNK-THWQ-7HES-T4X7"] = { valid = true, expire = "2026-11-17 12:27:52" },
