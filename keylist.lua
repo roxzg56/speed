@@ -1221,6 +1221,7 @@ return {
   ["DEVIL-CSAA-F6YA-4TBB"] = { valid = true, expire = "2026-12-16 22:24:36" },
   ["DEVIL-DLD3-URD6-QGHQ"] = { valid = true, expire = "2026-12-16 10:12:27" },
   ["DEVIL-TCVU-VESS-S8UA"] = { valid = true, expire = "2026-12-14 14:36:14" },
+  ["DEVIL-ZDTE-KHKU-XQK4"] = { valid = true, expire = "2026-12-17 08:55:24", created = "2026-12-10 08:55:24", creator = "618380424" },
   ["DEVL-2SG3-MNVN-NNLX"] = { valid = true, expire = "2026-12-08 17:29:26" },
   ["DEVL-3RZD-3RH7-YWX6"] = { valid = true, expire = "2026-12-08 17:29:34" },
   ["DEVL-4JCZ-H96Q-647V"] = { valid = true, expire = "2026-12-08 09:01:45" },
