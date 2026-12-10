@@ -1591,7 +1591,7 @@ return {
   ["ROXZ-H3MU-R4Q9-XEVV"] = { valid = true, expire = "2026-12-09 22:06:50" },
   ["ROXZ-H3RT-TZL3-HUAR"] = { valid = true, expire = "2027-01-03 14:08:59" },
   ["ROXZ-H4P4-REQT-8R72"] = { valid = true, expire = "2026-12-04 04:30:06" },
-  ["ROXZ-H6FV-GDYA-FQE3"] = { valid = true, expire = "2026-12-17 13:49:46" },
+  ["ROXZ-H6FV-GDYA-FQE3"] = { valid = false, reason = "Banned by admin", expire = "2026-12-17 13:49:46" },
   ["ROXZ-HACY-UPF8-BYWC"] = { valid = true, expire = "2026-12-17 09:37:55" },
   ["ROXZ-HB56-CX3L-24TX"] = { valid = true, expire = "2026-12-10 19:08:03" },
   ["ROXZ-HCDU-L4FY-TUF7"] = { valid = true, expire = "2026-11-26 11:55:49" },
