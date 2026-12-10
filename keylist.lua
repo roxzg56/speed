@@ -767,6 +767,7 @@ return {
   ["BGMI-PWSF-D62F-DVR4"] = { valid = true, expire = "2026-11-25 01:46:01" },
   ["BGMI-PXR6-9Y95-2QKZ"] = { valid = true, expire = "2027-01-06 23:07:46" },
   ["BGMI-PXWL-U6FD-YQPG"] = { valid = true, expire = "2026-11-24 00:18:20" },
+  ["BGMI-PXXJ-YJR4-9B53"] = { valid = true, expire = "2026-12-10 15:27:04", created = "2026-12-10 14:27:04", creator = "2126486054" },
   ["BGMI-PXZ7-XYXR-5ADF"] = { valid = true, expire = "2026-12-07 09:04:23" },
   ["BGMI-PZNF-RWFR-ECS4"] = { valid = true, expire = "2026-11-22 23:09:16" },
   ["BGMI-Q2GM-PKS2-WSQD"] = { valid = true, expire = "2026-11-20 15:35:04" },
