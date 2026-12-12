@@ -45,6 +45,7 @@ return {
   ["BGMI-2N7B-9N7K-XPMX"] = { valid = true, expire = "2026-12-03 13:35:25" },
   ["BGMI-2PS8-7PCF-LFSU"] = { valid = true, expire = "2026-11-24 17:35:09" },
   ["BGMI-2PWM-RMEG-WYFY"] = { valid = true, expire = "2026-12-05 15:54:57" },
+  ["BGMI-2RBS-CBNG-CWHR"] = { valid = true, expire = "2026-12-15 11:53:21", created = "2026-12-12 11:53:21", creator = "2126486054" },
   ["BGMI-2RX2-DWE5-JN9W"] = { valid = true, expire = "2026-12-11 03:47:41" },
   ["BGMI-2S4U-AKDJ-KUNJ"] = { valid = true, expire = "2026-11-23 00:48:18" },
   ["BGMI-2SR7-U3SW-HYDG"] = { valid = true, expire = "2026-12-07 15:00:30" },
