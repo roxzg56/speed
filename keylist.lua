@@ -1718,6 +1718,7 @@ return {
   ["ROXZ-9896-GACH-JD3S"] = { valid = true, max_devices = 10, expire = "2026-11-11 15:10:22" },
   ["ROXZ-9AUJ-M2M6-NZLN"] = { valid = true, expire = "2026-11-29 00:44:04" },
   ["ROXZ-9FSF-8MKC-NPZD"] = { valid = true, expire = "2026-11-25 11:49:00" },
+  ["ROXZ-9JBB-FTXS-CF5D"] = { valid = true, expire = "2026-12-13 09:24:13" },
   ["ROXZ-9K9K-8J7Y-CKF9"] = { valid = true, expire = "2026-12-18 09:09:59" },
   ["ROXZ-9KBF-3GY9-TDBN"] = { valid = true, expire = "2026-11-20 12:21:55" },
   ["ROXZ-9M67-7PY9-N24X"] = { valid = true, expire = "2026-12-06 22:06:50" },
