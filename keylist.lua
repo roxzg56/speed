@@ -2084,6 +2084,7 @@ return {
   ["VILLN-236P-JUHF-T4VR"] = { valid = true, expire = "2026-11-29 21:14:02" },
   ["VILLN-262Y-M5RW-B4NH"] = { valid = true, expire = "2026-11-27 23:36:04" },
   ["VILLN-27C2-RFHE-P56W"] = { valid = true, expire = "2026-12-12 11:16:52", created = "2026-12-12 10:16:52", creator = "1069319252" },
+  ["VILLN-286V-5VAC-566Y"] = { valid = true, expire = "2026-12-12 12:22:10", created = "2026-12-12 11:22:10", creator = "1069319252" },
   ["VILLN-29BD-76PT-QUUH"] = { valid = true, max_devices = 2, expire = "2026-11-20 23:53:56" },
   ["VILLN-2AJR-DD7D-HXGA"] = { valid = true, expire = "2026-12-05 16:21:43" },
   ["VILLN-2AP4-M2FZ-FCLP"] = { valid = true, expire = "2026-11-16 21:17:24" },
