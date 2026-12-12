@@ -17,6 +17,7 @@ return {
   ["ANIK-PSUQ-2US7-2QHP"] = { valid = true, expire = "2026-11-30 20:25:09" },
   ["ANIK-QGNW-LT7S-DW7X"] = { valid = true, expire = "2026-11-30 08:51:25" },
   ["BGMI-22EN-38K8-XD75"] = { valid = true, expire = "2026-12-17 11:38:25" },
+  ["BGMI-22K5-MUAF-G6N5"] = { valid = true, expire = "2026-12-12 21:11:57", created = "2026-12-12 17:11:57", creator = "2126486054" },
   ["BGMI-22R9-PHQ6-3KVN"] = { valid = true, expire = "2026-11-20 22:18:32" },
   ["BGMI-22VC-YYUD-KC5T"] = { valid = true, expire = "2027-01-03 18:49:44" },
   ["BGMI-25JP-A6V6-848R"] = { valid = true, expire = "2026-12-05 12:10:04" },
