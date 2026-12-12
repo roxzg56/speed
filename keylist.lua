@@ -1173,6 +1173,7 @@ return {
   ["BGMI-VRKB-QDMP-UXDB"] = { valid = true, expire = "2026-11-24 09:51:18" },
   ["BGMI-VVHW-NTMR-VJGJ"] = { valid = true, expire = "2026-11-25 22:26:22" },
   ["BGMI-VXDL-5ZPD-LJEA"] = { valid = true, expire = "2026-11-23 18:42:07" },
+  ["BGMI-VZQK-4V3F-586W"] = { valid = true, expire = "2026-12-13 15:48:53", created = "2026-12-12 15:48:53", creator = "2126486054" },
   ["BGMI-VZTN-AAVG-7ASX"] = { valid = true, expire = "2026-11-21 21:05:23" },
   ["BGMI-W23U-23SC-WE62"] = { valid = true, expire = "2026-12-12 03:40:08" },
   ["BGMI-W29H-JAT5-V4M8"] = { valid = true, expire = "2026-12-04 18:01:59" },
