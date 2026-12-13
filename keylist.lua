@@ -753,7 +753,7 @@ return {
   ["BGMI-JZ9R-MQ9V-VNYP"] = { valid = true, expire = "2026-11-21 13:54:36" },
   ["BGMI-K3J7-ZNBN-QU4P"] = { valid = true, expire = "2026-11-20 11:00:19" },
   ["BGMI-K3QW-WEK5-KUYQ"] = { valid = true, expire = "2026-12-11 23:07:26" },
-  ["BGMI-K3RP-HN6U-RARA"] = { valid = true, expire = "2026-12-14 04:40:12", created = "2026-12-13 23:40:12", creator = "2126486054" },
+  ["BGMI-K3RP-HN6U-RARA"] = { valid = false, reason = "Banned by admin", expire = "2026-12-14 04:40:12", created = "2026-12-13 23:40:12", creator = "2126486054" },
   ["BGMI-K4G7-U4WY-NPW5"] = { valid = true, expire = "2026-12-11 23:04:52" },
   ["BGMI-K4GQ-YBUJ-Y5GV"] = { valid = true, expire = "2026-12-11 12:51:19" },
   ["BGMI-K5CE-45DD-YRGP"] = { valid = true, expire = "2026-12-10 20:56:28" },
