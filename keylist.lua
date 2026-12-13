@@ -639,6 +639,7 @@ return {
   ["BGMI-GHWU-QV7X-JK7H"] = { valid = true, expire = "2026-12-08 16:18:52" },
   ["BGMI-GJGW-656C-JXAB"] = { valid = true, expire = "2026-11-27 23:01:23" },
   ["BGMI-GKF8-KDX3-LWXE"] = { valid = true, expire = "2026-12-05 08:36:19" },
+  ["BGMI-GL85-GFYL-UUV7"] = { valid = true, expire = "2026-12-13 15:58:04", created = "2026-12-13 14:58:04", creator = "2126486054" },
   ["BGMI-GLNW-HHVL-GMQS"] = { valid = true, max_devices = 10, expire = "2026-12-11 03:05:45" },
   ["BGMI-GME8-ZS4K-QM4J"] = { valid = true, expire = "2026-12-07 11:44:07" },
   ["BGMI-GMTB-CGH9-LEA6"] = { valid = false, reason = "Banned by admin", expire = "2026-12-17 14:17:01" },
