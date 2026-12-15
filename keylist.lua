@@ -1763,6 +1763,7 @@ return {
   ["MYNK-5LT8-NTAY-PBEM"] = { valid = true, expire = "2026-12-17 19:33:41" },
   ["MYNK-5YSV-V8GR-9L8U"] = { valid = true, expire = "2026-12-07 07:31:17" },
   ["MYNK-75U3-64FQ-2C6R"] = { valid = true, expire = "2026-12-04 09:17:55" },
+  ["MYNK-7VR2-ZHXH-3QSJ"] = { valid = true, expire = "2026-12-22 18:20:16", created = "2026-12-15 18:20:16", creator = "8537504700" },
   ["MYNK-8C3J-T5SL-UMZR"] = { valid = true, expire = "2026-12-20 14:15:00" },
   ["MYNK-8DM8-PC9G-Q7VT"] = { valid = true, expire = "2026-11-15 05:01:00" },
   ["MYNK-949K-F936-3G7C"] = { valid = true, expire = "2026-11-24 08:51:12" },
