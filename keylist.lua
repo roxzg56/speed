@@ -545,6 +545,7 @@ return {
   ["BGMI-CQ9F-T3JN-MDPA"] = { valid = true, expire = "2026-12-12 23:29:19" },
   ["BGMI-CQCB-F57A-EB5M"] = { valid = true, expire = "2026-12-09 13:49:17" },
   ["BGMI-CQL5-XC6C-DZJM"] = { valid = true, expire = "2026-12-05 20:15:32" },
+  ["BGMI-CR2K-F6E5-FC37"] = { valid = true, expire = "2026-12-16 16:47:18", created = "2026-12-16 15:47:18", creator = "2126486054" },
   ["BGMI-CRTG-BGT4-KU28"] = { valid = true, expire = "2026-12-04 20:31:51" },
   ["BGMI-CRZA-NBKU-ABMV"] = { valid = false, reason = "Banned by admin", expire = "2026-12-13 13:59:12" },
   ["BGMI-CS7E-V6FK-XZU3"] = { valid = true, expire = "2026-11-22 04:30:23" },
