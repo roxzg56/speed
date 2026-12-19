@@ -2376,6 +2376,7 @@ return {
   ["ROXZ-UM4B-RQUR-P6JD"] = { valid = true, max_devices = 2, expire = "2026-11-26 16:28:08" },
   ["ROXZ-UMMJ-KHXW-CEQL"] = { valid = true, expire = "2026-11-20 18:55:40" },
   ["ROXZ-UNN8-FMTN-WXSJ"] = { valid = true, expire = "2026-12-18 07:35:18" },
+  ["ROXZ-US2X-GT36-WTV6"] = { valid = true, expire = "2026-12-26 08:24:29" },
   ["ROXZ-US4G-RQW6-GDLL"] = { valid = true, expire = "2026-12-19 13:57:20" },
   ["ROXZ-UW7E-V7JJ-S9CK"] = { valid = false, reason = "Banned by admin", expire = "2026-12-11 05:29:15" },
   ["ROXZ-UWBV-VC4J-76HX"] = { valid = true, expire = "2026-12-12 06:10:29" },
