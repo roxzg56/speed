@@ -2381,6 +2381,7 @@ return {
   ["ROXZ-US4G-RQW6-GDLL"] = { valid = true, expire = "2026-12-19 13:57:20" },
   ["ROXZ-UW7E-V7JJ-S9CK"] = { valid = false, reason = "Banned by admin", expire = "2026-12-11 05:29:15" },
   ["ROXZ-UWBV-VC4J-76HX"] = { valid = true, expire = "2026-12-12 06:10:29" },
+  ["ROXZ-UYEN-58QB-C3CL"] = { valid = true, expire = "2026-12-27 06:36:37" },
   ["ROXZ-V2A6-VAV5-UK6F"] = { valid = true, expire = "2026-11-22 16:48:58" },
   ["ROXZ-V8ZF-8YSN-NGDX"] = { valid = true, expire = "2026-12-10 18:06:08" },
   ["ROXZ-VEVW-TDWJ-WLBG"] = { valid = true, expire = "2026-12-10 12:12:21" },
