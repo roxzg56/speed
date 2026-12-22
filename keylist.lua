@@ -2403,6 +2403,7 @@ return {
   ["ROXZ-VLFN-PN9B-97TS"] = { valid = true, expire = "2026-11-26 12:40:21" },
   ["ROXZ-VQLY-PPFZ-8G6B"] = { valid = true, expire = "2026-12-17 13:12:59" },
   ["ROXZ-VQSK-9J6H-D3ML"] = { valid = true, expire = "2026-11-18 17:05:35" },
+  ["ROXZ-VSDR-8TWA-L7MR"] = { valid = true, expire = "2026-12-22 18:29:05", created = "2026-12-22 17:29:05" },
   ["ROXZ-VTQJ-9YTC-DSUZ"] = { valid = true, expire = "2026-11-26 11:40:26" },
   ["ROXZ-VWP9-CFQS-DUPU"] = { valid = false, reason = "DISABLED", expire = "2026-12-11 18:17:08" },
   ["ROXZ-VY9Q-N2FW-4SMU"] = { valid = true, expire = "2026-12-11 10:02:53" },
