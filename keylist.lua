@@ -2463,6 +2463,7 @@ return {
   ["ROXZ-ZQH4-6NEN-S8ZD"] = { valid = true, expire = "2026-11-25 14:56:52" },
   ["ROXZ-ZT29-BD3B-MF59"] = { valid = true, expire = "2026-11-20 10:39:05" },
   ["ROXZ-ZUSQ-R7AD-PYJH"] = { valid = true, expire = "2026-11-21 07:25:19" },
+  ["ROXZ-ZZBG-FM92-FR3E"] = { valid = true, expire = "2026-12-29 14:25:50" },
   ["ROXZ_GAMING-4HOUR"] = { valid = true, max_devices = 10, expire = "2026-11-15 16:57:22" },
   ["ROXZ_GAMING-TRIAL"] = { valid = true, expire = "2026-11-15 07:14:59" },
   ["RX2-2WDX-NB33-BE87"] = { valid = true, expire = "2026-11-21 04:45:11" },
