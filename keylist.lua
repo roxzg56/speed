@@ -1982,6 +1982,7 @@ return {
   ["ROXZ-3N87-4FH2-86HD"] = { valid = true, expire = "2026-11-26 08:52:30" },
   ["ROXZ-3N8E-6SN3-FFNZ"] = { valid = true, expire = "2026-11-25 13:46:48" },
   ["ROXZ-3NCQ-LQYT-K8MG"] = { valid = true, expire = "2026-11-22 16:19:47" },
+  ["ROXZ-3Q9T-6JRH-WVAQ"] = { valid = true, expire = "2026-12-22 22:17:10", created = "2026-12-22 20:17:10" },
   ["ROXZ-3QSA-FEV2-92AK"] = { valid = true, expire = "2026-11-19 11:11:39" },
   ["ROXZ-3R4N-JK38-4WLJ"] = { valid = true, expire = "2026-11-25 10:06:20" },
   ["ROXZ-3RXH-FKM6-77D9"] = { valid = true, expire = "2026-12-17 15:17:33" },
