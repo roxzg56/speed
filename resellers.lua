@@ -2,7 +2,7 @@ return {
   ["1050936826"] = { name = "R2X", max_days = 30, max_keys = 400, prefix = "R2X", active = true, valid_until = "2026-12-19 12:03:55" },
   ["1069319252"] = { name = "VILLN", max_days = 30, max_keys = 400, prefix = "VILLN", active = true, valid_until = "2026-12-19 10:03:22" },
   ["212648605"] = { name = "BGMI", max_days = 30, max_keys = 400, prefix = "BGMI", active = true, valid_until = "2026-12-19 16:06:26" },
-  ["2126486054"] = { name = "BGMI", max_days = 30, max_keys = 400, prefix = "BGMI", active = true, valid_until = "2026-12-19 16:28:07" },
+  ["2126486054"] = { name = "BGMI", max_days = 30, max_keys = 400, prefix = "BGMI", active = true, valid_until = "2027-01-22 17:22:45" },
   ["5738050034"] = { name = "OMAN", max_days = 7, max_keys = 1, prefix = "LUND", active = true, valid_until = "2026-11-19 17:28:48" },
   ["618380424"] = { name = "DEVL", max_days = 7, max_keys = 100, prefix = "DEVIL", active = true, valid_until = "2026-12-13 23:54:25" },
   ["6216023783"] = { name = "VILLAIN", max_days = 30, max_keys = 500, prefix = "VILLAIN", active = true, valid_until = "2027-01-19 12:11:48" },
