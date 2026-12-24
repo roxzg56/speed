@@ -451,6 +451,7 @@ return {
   ["BGMI-9ZHN-5CE5-Z7EZ"] = { valid = true, expire = "2026-11-23 17:52:15" },
   ["BGMI-9ZVU-3PNV-FP9Z"] = { valid = true, expire = "2026-12-05 15:53:59" },
   ["BGMI-A2A9-GRWU-U6WT"] = { valid = true, expire = "2026-12-03 12:40:31" },
+  ["BGMI-A2CW-GN7U-9CV6"] = { valid = true, expire = "2026-12-24 17:11:22", created = "2026-12-24 16:41:22", creator = "2126486054" },
   ["BGMI-A2WP-J96V-54KV"] = { valid = true, expire = "2026-12-15 08:19:34" },
   ["BGMI-A3Y3-CZ4U-7X4X"] = { valid = true, expire = "2026-12-31 13:59:34", created = "2026-12-24 13:59:34", creator = "2126486054" },
   ["BGMI-A4HK-GEFF-W3AY"] = { valid = true, expire = "2026-12-17 12:33:31" },
