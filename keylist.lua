@@ -3735,5 +3735,6 @@ return {
   ["XLR8-MSZ5-H77P-5YPF"] = { valid = true, expire = "2026-12-23 22:36:07" },
   ["XLR8-ULSL-NJZV-2MH5"] = { valid = true, max_devices = 3, expire = "2026-12-23 18:43:37" },
   ["XLR8-VKME-44B9-M7LF"] = { valid = true, expire = "2026-12-28 19:01:00" },
+  ["XLR8-VX4Z-L8BT-XL34"] = { valid = true, expire = "2026-12-31 19:17:29", created = "2026-12-24 19:17:29", creator = "7841060833" },
   ["XLR8-YGHM-YW48-KXAH"] = { valid = true, expire = "2026-12-28 15:53:54" },
 }
