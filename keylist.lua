@@ -1921,6 +1921,7 @@ return {
   ["LUND-KXYE-MHV8-7D35"] = { valid = true, expire = "2026-11-18 12:01:56" },
   ["LUND-V26J-LGS3-JUJ2"] = { valid = true, expire = "2026-11-13 13:37:30" },
   ["LUND-WNLE-DVJQ-58CL"] = { valid = true, expire = "2026-11-19 15:03:28" },
+  ["MOODY-9KMR-2YVV-7URK"] = { valid = true, expire = "2026-12-31 17:52:43", created = "2026-12-24 17:52:43", creator = "726169068" },
   ["MOODY-LCLU-GZPK-UUPV"] = { valid = true, expire = "2026-12-31 17:43:25", created = "2026-12-24 17:43:25", creator = "726169068" },
   ["MYNK"] = { valid = true, max_devices = 10, expire = "2026-11-15 10:55:23" },
   ["MYNK-2TX4-YVYQ-E6QG"] = { valid = true, expire = "2026-11-17 04:59:40" },
