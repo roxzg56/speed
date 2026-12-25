@@ -2457,6 +2457,7 @@ return {
   ["ROXZ-T82D-RC65-XKYD"] = { valid = true, expire = "2026-11-26 16:33:35" },
   ["ROXZ-T9DD-JKYC-95G2"] = { valid = true, expire = "2026-12-10 20:51:31" },
   ["ROXZ-TCR6-EVXS-MPHV"] = { valid = true, expire = "2026-12-30 16:32:26" },
+  ["ROXZ-TFGM-GEHD-877R"] = { valid = true, max_devices = 10, expire = "2026-12-26 09:43:44", created = "2026-12-25 09:43:44" },
   ["ROXZ-TFRT-DQ4Q-KG3M"] = { valid = true, expire = "2026-12-24 07:01:29" },
   ["ROXZ-TFS8-WGGC-PH3F"] = { valid = true, expire = "2026-11-30 09:09:24" },
   ["ROXZ-THF4-T6Z2-7VAD"] = { valid = true, expire = "2026-11-21 10:22:30" },
