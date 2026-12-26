@@ -2553,6 +2553,7 @@ return {
   ["ROXZ-YZY5-Q5SB-2CWB"] = { valid = true, expire = "2026-12-09 10:59:13" },
   ["ROXZ-Z36K-JGLA-EWWM"] = { valid = true, expire = "2026-12-14 22:17:21" },
   ["ROXZ-Z45T-MJJG-D78G"] = { valid = true, expire = "2026-12-01 05:29:32" },
+  ["ROXZ-Z5UL-YM2F-EZEU"] = { valid = true, expire = "2027-01-02 09:53:48" },
   ["ROXZ-Z77T-JQGP-7U7G"] = { valid = true, expire = "2026-12-08 05:42:11" },
   ["ROXZ-Z7NS-UQP7-QVX4"] = { valid = true, expire = "2026-12-18 12:25:47" },
   ["ROXZ-Z878-7QLT-ZYF4"] = { valid = true, expire = "2026-12-11 02:16:50" },
