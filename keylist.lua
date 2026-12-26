@@ -2041,6 +2041,7 @@ return {
   ["ROXZ-2M6Q-9G8A-CDXP"] = { valid = true, expire = "2026-11-19 07:35:09" },
   ["ROXZ-2NJU-4JXY-A52A"] = { valid = true, expire = "2026-12-17 12:17:11" },
   ["ROXZ-2S4B-Z534-TWC9"] = { valid = false, reason = "Bhai ab 1 day use Krliya ab buy kro", expire = "2026-11-27 13:43:29" },
+  ["ROXZ-2SMR-38ZM-SUFA"] = { valid = true, expire = "2027-01-02 11:39:08" },
   ["ROXZ-2SW9-342E-9VW8"] = { valid = true, expire = "2026-12-15 15:06:09" },
   ["ROXZ-2VUS-FDQ5-PRDG"] = { valid = true, expire = "2026-11-27 03:33:44" },
   ["ROXZ-2W67-VF26-TTR4"] = { valid = false, reason = "NO HSE", expire = "2026-12-02 13:07:42" },
