@@ -2637,6 +2637,7 @@ return {
   ["VILLAIN-6HNX-RUNT-DBTD"] = { valid = true, expire = "2026-12-27 10:44:00" },
   ["VILLAIN-75X5-BDF8-TFGB"] = { valid = true, expire = "2026-12-27 10:08:26" },
   ["VILLAIN-78G8-C52J-JZ6P"] = { valid = true, expire = "2026-12-25 02:18:32" },
+  ["VILLAIN-7A2U-DLXF-8SVT"] = { valid = true, expire = "2026-12-28 13:20:33", created = "2026-12-27 13:20:33", creator = "6216023783" },
   ["VILLAIN-7BMD-JBKT-VRVX"] = { valid = true, max_devices = 10, expire = "2026-12-25 16:19:03" },
   ["VILLAIN-84GF-T88S-8U8U"] = { valid = true, expire = "2026-12-31 04:32:01" },
   ["VILLAIN-8XAA-3T6M-NZYR"] = { valid = true, expire = "2026-12-29 19:13:48" },
