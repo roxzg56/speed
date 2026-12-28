@@ -3935,4 +3935,5 @@ return {
   ["XLR8-X5UH-XRFP-SLR4"] = { valid = true, expire = "2026-12-27 14:01:53" },
   ["XLR8-Y3YZ-2GTH-8U7B"] = { valid = true, expire = "2026-12-26 02:21:14" },
   ["XLR8-YGHM-YW48-KXAH"] = { valid = true, expire = "2026-12-28 15:53:54" },
+  ["XLR8-YPBQ-8PNJ-UEPT"] = { valid = true, expire = "2026-12-28 09:28:55", created = "2026-12-28 08:28:55", creator = "7841060833" },
 }
