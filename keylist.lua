@@ -1921,6 +1921,7 @@ return {
   ["LUND-KXYE-MHV8-7D35"] = { valid = true, expire = "2026-11-18 12:01:56" },
   ["LUND-V26J-LGS3-JUJ2"] = { valid = true, expire = "2026-11-13 13:37:30" },
   ["LUND-WNLE-DVJQ-58CL"] = { valid = true, expire = "2026-11-19 15:03:28" },
+  ["MOODY-8D5B-8W9J-MSLK"] = { valid = true, expire = "2027-01-06 11:09:32", created = "2026-12-30 11:09:32", creator = "726169068" },
   ["MOODY-9KMR-2YVV-7URK"] = { valid = true, expire = "2026-12-31 17:52:43" },
   ["MOODY-ESHF-FTCM-7T9C"] = { valid = true, expire = "2027-01-04 03:58:10" },
   ["MOODY-LCLU-GZPK-UUPV"] = { valid = true, expire = "2026-12-31 17:43:25" },
