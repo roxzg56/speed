@@ -2790,6 +2790,7 @@ return {
   ["VILLAIN-HLWG-6SV7-2MX5"] = { valid = true, expire = "2027-01-06 17:09:47" },
   ["VILLAIN-HNTB-ZRYW-NR5Q"] = { valid = true, expire = "2026-12-28 14:39:20" },
   ["VILLAIN-HWJA-BFG6-565V"] = { valid = true, expire = "2026-12-29 18:30:04" },
+  ["VILLAIN-HYLR-Q7WS-TZMR"] = { valid = true, expire = "2026-12-31 01:51:49", created = "2026-12-30 23:51:49", creator = "6216023783" },
   ["VILLAIN-J2A9-N4UL-7QZL"] = { valid = true, expire = "2026-12-25 01:11:22" },
   ["VILLAIN-J2M8-WWH5-QW22"] = { valid = true, expire = "2026-12-30 15:59:18" },
   ["VILLAIN-J6J5-8CU5-QCHJ"] = { valid = true, expire = "2026-12-28 13:20:47" },
