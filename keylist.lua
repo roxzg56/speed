@@ -1945,6 +1945,7 @@ return {
   ["MYNK-FLSS-3C6A-PEZF"] = { valid = true, expire = "2026-12-23 09:58:44" },
   ["MYNK-FTVF-B3WR-GKF3"] = { valid = true, expire = "2026-11-23 17:25:44" },
   ["MYNK-GCEB-CJCM-CLN7"] = { valid = true, expire = "2026-12-20 00:42:09" },
+  ["MYNK-HDBF-A8SU-ED6C"] = { valid = true, expire = "2027-01-06 19:42:28", created = "2026-12-30 19:42:28", creator = "8537504700" },
   ["MYNK-HUEN-Z2A3-JGYW"] = { valid = true, expire = "2026-11-17 14:29:09" },
   ["MYNK-JUPU-YE2J-K2RR"] = { valid = false, reason = "Banned by admin", expire = "2026-12-18 15:08:53" },
   ["MYNK-JV8E-VLZB-HY4A"] = { valid = true, expire = "2026-12-19 12:21:31" },
