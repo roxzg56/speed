@@ -4113,6 +4113,7 @@ return {
   ["XLR8-8ZF4-JCMZ-CTL5"] = { valid = true, expire = "2026-12-29 17:12:10" },
   ["XLR8-9BME-23YQ-V6WX"] = { valid = true, expire = "2027-01-07 18:34:44" },
   ["XLR8-9DY8-GTEK-D2KB"] = { valid = true, expire = "2026-12-30 11:52:50" },
+  ["XLR8-9K6F-WARP-QZLC"] = { valid = true, expire = "2027-01-04 23:50:24", created = "2026-12-31 23:50:24", creator = "7841060833" },
   ["XLR8-AV4F-ZNLS-4RDW"] = { valid = true, expire = "2026-12-30 10:42:44" },
   ["XLR8-C2QU-4LCY-V4XT"] = { valid = true, expire = "2026-12-30 11:52:59" },
   ["XLR8-C4KB-FGKK-DV9M"] = { valid = true, expire = "2027-01-03 16:46:51" },
