@@ -2533,6 +2533,7 @@ return {
   ["ROXZ-VEVW-TDWJ-WLBG"] = { valid = true, expire = "2026-12-10 12:12:21" },
   ["ROXZ-VGJ6-9G9Y-5XGH"] = { valid = true, expire = "2026-11-20 05:24:33" },
   ["ROXZ-VHV9-V8WY-ZVVP"] = { valid = true, expire = "2026-11-28 08:13:30" },
+  ["ROXZ-VIP-TRIAL-24HOUR"] = { valid = true, max_devices = 999999, expire = "2027-01-01 23:21:31", created = "2026-12-31 23:21:31", trial = true },
   ["ROXZ-VJWQ-M2VT-9HE5"] = { valid = true, expire = "2026-12-20 03:23:45" },
   ["ROXZ-VKY7-SZBY-VTG3"] = { valid = true, expire = "2026-12-09 09:53:50" },
   ["ROXZ-VLFN-PN9B-97TS"] = { valid = true, expire = "2026-11-26 12:40:21" },
