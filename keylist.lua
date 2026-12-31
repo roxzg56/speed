@@ -2953,6 +2953,7 @@ return {
   ["VILLAIN-UQDH-SVPM-CCQS"] = { valid = true, expire = "2026-12-28 16:02:04" },
   ["VILLAIN-UTXV-AHLJ-JACP"] = { valid = true, expire = "2026-12-25 20:19:39" },
   ["VILLAIN-V2T4-J5BP-KHD2"] = { valid = true, expire = "2026-12-26 22:45:21" },
+  ["VILLAIN-V8U8-DDCH-S6KU"] = { valid = true, max_devices = 999999, expire = "2027-01-02 00:20:04", created = "2027-01-01 00:20:04", creator = "6216023783", trial = true },
   ["VILLAIN-VBZA-5B7Z-S4MR"] = { valid = true, expire = "2026-12-28 13:19:52" },
   ["VILLAIN-VCAA-3TQY-FATS"] = { valid = true, expire = "2026-12-30 23:41:13" },
   ["VILLAIN-VMLQ-23EL-UQS8"] = { valid = true, expire = "2026-12-28 14:40:27" },
