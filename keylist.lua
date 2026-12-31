@@ -4092,7 +4092,7 @@ return {
   ["XLR8-28QG-S4GQ-2R6G"] = { valid = false, reason = "Banned by admin", expire = "2026-12-30 22:08:15" },
   ["XLR8-2CK5-TWT2-ZFXM"] = { valid = true, max_devices = 10, expire = "2027-01-02 10:07:25" },
   ["XLR8-36TS-F9NJ-XXPJ"] = { valid = true, expire = "2026-12-23 21:41:01" },
-  ["XLR8-38R6-9L83-ACCD"] = { valid = true, expire = "2027-01-07 18:51:19", created = "2026-12-31 18:51:19", creator = "7841060833" },
+  ["XLR8-38R6-9L83-ACCD"] = { valid = false, reason = "Banned by admin", expire = "2027-01-07 18:51:19", created = "2026-12-31 18:51:19", creator = "7841060833" },
   ["XLR8-39ZW-GEYF-8V5Y"] = { valid = true, expire = "2026-12-29 00:45:00" },
   ["XLR8-46NT-N4GP-SG6E"] = { valid = true, max_devices = 5, expire = "2026-12-27 19:01:35" },
   ["XLR8-6BZU-WJRV-QCQK"] = { valid = true, expire = "2026-12-28 13:27:45" },
