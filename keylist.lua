@@ -2522,6 +2522,7 @@ return {
   ["ROXZ-UFXX-K7K2-SY46"] = { valid = true, expire = "2026-12-03 09:48:50" },
   ["ROXZ-ULPP-EM4S-6R74"] = { valid = true, expire = "2026-12-18 11:23:23" },
   ["ROXZ-UM4B-RQUR-P6JD"] = { valid = true, max_devices = 2, expire = "2026-11-26 16:28:08" },
+  ["ROXZ-UMD4-NCBN-SRPF"] = { valid = true, max_devices = 10, expire = "2027-01-01 21:01:34" },
   ["ROXZ-UMMJ-KHXW-CEQL"] = { valid = true, expire = "2026-11-20 18:55:40" },
   ["ROXZ-UNN8-FMTN-WXSJ"] = { valid = true, expire = "2026-12-18 07:35:18" },
   ["ROXZ-US2X-GT36-WTV6"] = { valid = true, expire = "2026-12-26 08:24:29" },
