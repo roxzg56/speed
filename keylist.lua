@@ -2826,6 +2826,7 @@ return {
   ["VILLAIN-FTHL-EEPT-CTRP"] = { valid = true, expire = "2026-12-25 23:58:47" },
   ["VILLAIN-FU6L-TZER-BY3K"] = { valid = true, expire = "2026-12-23 18:06:27" },
   ["VILLAIN-FUGY-8D6G-KSUP"] = { valid = true, expire = "2026-12-27 10:07:43" },
+  ["VILLAIN-G4P4-8YWR-K3RH"] = { valid = true, expire = "2027-01-02 17:52:54", created = "2027-01-02 16:52:54", creator = "6216023783" },
   ["VILLAIN-G6L6-6GRD-VPKH"] = { valid = true, expire = "2026-12-31 09:02:24" },
   ["VILLAIN-G989-8QXZ-B7P4"] = { valid = true, expire = "2026-12-31 16:29:14" },
   ["VILLAIN-GAUS-N3JR-GSBT"] = { valid = true, expire = "2027-01-01 09:23:46" },
