@@ -2913,6 +2913,7 @@ return {
   ["VILLAIN-N4TN-8KZ2-5H88"] = { valid = true, expire = "2026-12-28 04:08:14" },
   ["VILLAIN-N5QG-45DU-6BMT"] = { valid = true, expire = "2026-12-31 11:48:50" },
   ["VILLAIN-N6TD-AJPD-RFM2"] = { valid = true, expire = "2026-12-28 01:59:01" },
+  ["VILLAIN-N97G-7SZP-9EJK"] = { valid = true, expire = "2027-01-03 01:08:00", created = "2027-01-02 20:08:00", creator = "6216023783" },
   ["VILLAIN-NEGM-RBB8-S6QY"] = { valid = true, expire = "2026-12-28 02:12:36" },
   ["VILLAIN-NJ3W-JW9R-HMGX"] = { valid = true, expire = "2026-12-28 00:00:02" },
   ["VILLAIN-NNEY-E8A3-G57Z"] = { valid = true, expire = "2026-12-27 14:48:50" },
